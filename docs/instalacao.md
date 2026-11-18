@@ -33,7 +33,7 @@ O arquivo prepara textos e JSON localmente; ele não conecta uma IA nem publica 
 
 ## 2. Skill nativa (ambientes de agente)
 
-Obtenha o repositório do GitHub e use Python 3 (biblioteca padrão):
+Se baixou `marketing-hub-repository.zip`, extraia o arquivo e abra a pasta `marketing-hub`. Rode os comandos abaixo a partir da raiz do repositório, onde está a pasta `scripts/`. Se clonou o GitHub, entre na pasta que contém `scripts/` antes de continuar.
 
 ```bash
 python scripts/install.py --platform codex --scope user
