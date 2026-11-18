@@ -25,6 +25,8 @@ Na [release oficial v2.4.2](https://github.com/paulopizzatto-del/marketing-hub/r
 - **Instalar somente os arquivos da skill:** [skill.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/skill.zip). O ZIP contém a pasta `marketinghub/`; veja os caminhos por plataforma no guia.
 - **Conferir a integridade dos arquivos:** [SHA256SUMS.txt](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/SHA256SUMS.txt) é opcional.
 
+Os links acima são da v2.4.2. Para encontrar uma versão posterior, consulte a [release mais recente](https://github.com/paulopizzatto-del/marketing-hub/releases/latest).
+
 Se quer apenas experimentar, não precisa baixar um pacote: use o [prompt portátil](prompts/marketinghub-universal.md). O [Studio](docs/instalacao.md#studio-local-arquivo-html) é um HTML que você baixa e abre no computador; ainda não há demonstração online.
 
 ## O que é o Marketing Hub?
