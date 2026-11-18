@@ -1,8 +1,17 @@
 # Instalação do Marketing Hub
 
-O projeto tem dois modos. Escolha o que seu ambiente realmente suporta.
+Escolha o caminho conforme o que você quer fazer: experimentar o prompt, usar o Studio local, instalar a skill em um agente ou importar o pacote de plugin. Os pacotes da versão 2.4.2 estão separados por finalidade abaixo.
 
-## Studio de briefing no navegador
+## Downloads da versão 2.4.2
+
+Na [release oficial](https://github.com/paulopizzatto-del/marketing-hub/releases/tag/v2.4.2), cada ZIP tem uma finalidade:
+
+- [`marketing-hub-plugin.zip`](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-plugin.zip): pacote de plugin para o fluxo de importação disponível na plataforma.
+- [`marketing-hub-repository.zip`](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-repository.zip): repositório completo, com o instalador, o Studio e a documentação.
+- [`skill.zip`](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/skill.zip): apenas os arquivos de runtime da skill; para instalação guiada, prefira o repositório completo.
+- [`SHA256SUMS.txt`](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/SHA256SUMS.txt): verificação opcional de integridade.
+
+## Studio local (arquivo HTML)
 
 O Studio é uma página HTML independente. Ele funciona **localmente, sem cadastro ou instalação de pacotes**. O GitHub exibe arquivos `.html` como código-fonte, e não como uma demonstração executável. Para usá-lo:
 
@@ -44,6 +53,9 @@ O instalador copia somente os arquivos de runtime e metadados. `--force` prepara
 |---|---|---|
 | Codex / Gemini CLI / GitHub Copilot / Cursor | `.agents/skills/marketinghub` | `~/.agents/skills/marketinghub` |
 | Claude Code | `.claude/skills/marketinghub` | `~/.claude/skills/marketinghub` |
+
+Se baixar somente `skill.zip`, extraia e copie a pasta `marketinghub` para o caminho da plataforma: `.agents/skills/marketinghub` (ou `~/.agents/skills/marketinghub` para o usuário) em Codex, Gemini CLI, Copilot e Cursor; ou `.claude/skills/marketinghub` (ou `~/.claude/skills/marketinghub`) no Claude Code.
+
 
 **Cursor e outros editores:** o instalador usa `.agents/skills` para Cursor local compatível. Cloud Agents e outras superfícies podem ter regras próprias; o prompt universal continua como fallback. Não garantimos autoativação sem teste de ponta a ponta.
 

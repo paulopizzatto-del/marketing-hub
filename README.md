@@ -7,14 +7,25 @@
 <p align="center"><strong>Um kit editorial open-source para transformar estratégia, fatos e voz de marca em conteúdo revisável.</strong></p>
 
 <p align="center">
-  <a href="docs/instalacao.md#studio-de-briefing-no-navegador"><strong>Usar o Studio no navegador</strong></a> ·
+  <a href="docs/instalacao.md#studio-local-arquivo-html"><strong>Baixar o Studio (local)</strong></a> ·
   <a href="prompts/marketinghub-universal.md">Experimentar o prompt</a> ·
   <a href="#comece-sem-instalar">Como usar</a> ·
-  <a href="https://github.com/paulopizzatto-del/marketing-hub/releases/latest">Versão pública</a> ·
+  <a href="#baixe-o-pacote-certo">Escolher download</a> ·
   <a href="README.en.md">English</a>
 </p>
 
 > **Versão 2.4.2:** código aberto com Studio de briefing, guias editoriais, protocolo experimental e orientações de acesso para o público. A publicação não implica superioridade editorial comprovada por testes reais.
+
+## Baixe o pacote certo
+
+Na [release oficial v2.4.2](https://github.com/paulopizzatto-del/marketing-hub/releases/tag/v2.4.2), escolha pelo que pretende fazer:
+
+- **Importar como plugin em um ambiente compatível:** [marketing-hub-plugin.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-plugin.zip). A disponibilidade de importação depende da plataforma; o ZIP não significa aprovação ou publicação em um catálogo.
+- **Instalar a skill com o instalador:** [marketing-hub-repository.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-repository.zip). Extraia a pasta e siga [as instruções de instalação](docs/instalacao.md#2-skill-nativa-ambientes-de-agente).
+- **Instalar somente os arquivos da skill:** [skill.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/skill.zip). O ZIP contém a pasta `marketinghub/`; veja os caminhos por plataforma no guia.
+- **Conferir a integridade dos arquivos:** [SHA256SUMS.txt](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/SHA256SUMS.txt) é opcional.
+
+Se quer apenas experimentar, não precisa baixar um pacote: use o [prompt portátil](prompts/marketinghub-universal.md). O [Studio](docs/instalacao.md#studio-local-arquivo-html) é um HTML que você baixa e abre no computador; ainda não há demonstração online.
 
 ## O que é o Marketing Hub?
 
@@ -24,7 +35,7 @@ A proposta é tornar o briefing mais claro, a voz mais reconhecível e a aprova�
 
 ## Comece sem instalar
 
-**Studio de briefing:** [veja como baixar e abrir o Studio](docs/instalacao.md#studio-de-briefing-no-navegador). A página estática organiza oferta, público, posicionamento, fatos e três amostras, produzindo um prompt e um JSON reutilizável. **Atenção:** o link direto para `docs/studio.html` no GitHub mostra o código do arquivo; não abre o aplicativo em execução. O Studio funciona no navegador depois de baixado. O GitHub Pages ainda precisa ser habilitado pelo mantenedor para oferecer um link público de uso online.
+**Studio de briefing:** [veja como baixar e abrir o Studio](docs/instalacao.md#studio-local-arquivo-html). A página estática organiza oferta, público, posicionamento, fatos e três amostras, produzindo um prompt e um JSON reutilizável. **Atenção:** o link direto para `docs/studio.html` no GitHub mostra o código do arquivo; não abre o aplicativo em execução. O Studio funciona no navegador depois de baixado. O GitHub Pages ainda precisa ser habilitado pelo mantenedor para oferecer um link público de uso online.
 
 1. Abra o [prompt portátil](prompts/marketinghub-universal.md), copie todo o texto e cole no seu assistente.
 2. Descreva o negócio, o público e a tarefa. Para calibrar a voz, cole três textos que você aprova.

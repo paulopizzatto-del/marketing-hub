@@ -4,7 +4,18 @@
 
 Marketing Hub helps organize a voice card from writing samples and use that context for social posts, revisions, short-video scripts and replies.
 
-**[Português](README.md) · [Portable prompt](prompts/marketinghub-universal.md) · [Official release](https://github.com/paulopizzatto-del/marketing-hub/releases/latest)**
+**[Português](README.md) · [Portable prompt](prompts/marketinghub-universal.md) · [Choose a download](#choose-the-right-download) · [Official release](https://github.com/paulopizzatto-del/marketing-hub/releases/latest)**
+
+## Choose the right download
+
+For the current [official v2.4.2 release](https://github.com/paulopizzatto-del/marketing-hub/releases/tag/v2.4.2), choose:
+
+- **Import the plugin in a compatible environment:** [marketing-hub-plugin.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-plugin.zip). Import options depend on the platform; this ZIP is not an approval or listing in a plugin directory.
+- **Install the skill with the included installer:** [marketing-hub-repository.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/marketing-hub-repository.zip); extract it, then follow the [installation guide](docs/instalacao.md#2-skill-nativa-ambientes-de-agente).
+- **Get only the skill files:** [skill.zip](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/skill.zip); it contains a `marketinghub/` folder. See the guide for platform paths.
+- **Verify file integrity (optional):** [SHA256SUMS.txt](https://github.com/paulopizzatto-del/marketing-hub/releases/download/v2.4.2/SHA256SUMS.txt).
+
+For a quick trial, no ZIP is needed: copy the [portable prompt](prompts/marketinghub-universal.md). The Studio is a local HTML file, not an online demo; see the [download steps](docs/instalacao.md#studio-local-arquivo-html).
 
 ## Language status
 
